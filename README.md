@@ -51,6 +51,10 @@ For a more complete description of the architectural philosophy read
 
 <!-- ![Exo playinb pokemon go](docs/images/exo_playing.gif) -->
 
+## Mission Control UI
+
+This fork ships a Next.js control plane at **[`apps/mission-control/`](apps/mission-control/)** — a beautiful, dark-first, keyboard-first UI that unifies [Mission Control](https://github.com/MeisnerDan/mission-control) task orchestration with the EXO recursive-self-improvement substrate. Every EXO capability (event log + time-travel, sandboxes + snapshots, lineage, substrate/executor split, self-mod) is a usable UI control. See [`apps/mission-control/README.md`](apps/mission-control/README.md) for the vision, architecture, and quick-start.
+
 ## Quick Start
 
 Exo was designed to be incredibly simple to use. With just a few commands you
